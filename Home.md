@@ -2,7 +2,7 @@ Welcome to the climate-fever wiki!
 
 # Questions & Answers
 
-Question:
+## Question 1
 
 `I want to ask if it is possible to make more research on some, or do I have to stick with the article provided and my common sense.`
 
@@ -14,4 +14,10 @@ Short answer:
 
 No, you have to stick to the context provided (evidence sentence) and your common sense to validate the claim (support/refute). If you feel that not enough info is provided you must choose this third option.
 
-***
+## Question 2
+
+`You mention the sources of evidence sentences are not provided, however I do find a link to the source next to the sentence. Is this correct? Am I supposed to follow the link in case I feel the info provided is not enough?`
+
+Answer:
+
+The source for the evidence sentences are provided for completeness only. You *MUST NOT* follow the link to get more information. If the information given by the evidence sentence combined with your common sense is not enough to validate the claim, please choose the third option (NOT ENOUGH INFO). See also Question 1.
