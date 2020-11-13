@@ -21,3 +21,29 @@ No, you have to stick to the context provided (evidence sentence) and your commo
 Answer:
 
 The source for the evidence sentences are provided for completeness only. You *MUST NOT* follow the link to get more information. If the information given by the evidence sentence combined with your common sense is not enough to validate the claim, please choose the third option (NOT ENOUGH INFO). See also Question 1.
+
+## Question 3
+
+`Is there a way to go back and check previous claims or sentences to make adjustments or corrections after saving it?`
+
+Answer:
+
+You can only go back approximately five annotations. Usually, your first guess is the best answer. Try to answer intuitively.
+
+## Question 4
+
+`In case I am spending too much time to resolve a sentence and I want to continue with the other sentences and claims, is it possible to skip it and go back to resolve it later? `
+
+Answer:
+
+Also see question 3. Do not stick to long with one evidence sentence (you should not take longer than ~1 min per evidence sentence). If you are uncertain, just use the “not enough info” option.
+
+## Question 5
+
+`If there is a claim talking about a fact for example and the evidence sentence is saying something similar to the claim but not exactly referring to the claim, what do I select for that?`
+
+Answer:
+
+You can treat each evidence sentence independently. If you think that a particular evidence sentence is raising your certainty that the statement(s) in the claim are true (or false) you can label it as supporting (or refuting). If it does not provide any evidence that would make your verdict about the claim any more certain, you can select not enough information.
+
+If you feel that a claim is too confusing (i.e. if there is a contradiction within the claim), you may also flag it (by activating the flag icon on the upper right corner of the Prodigy UI).
