@@ -47,3 +47,11 @@ Answer:
 You can treat each evidence sentence independently. If you think that a particular evidence sentence is raising your certainty that the statement(s) in the claim are true (or false) you can label it as supporting (or refuting). If it does not provide any evidence that would make your verdict about the claim any more certain, you can select not enough information.
 
 If you feel that a claim is too confusing (i.e. if there is a contradiction within the claim), you may also flag it (by activating the flag icon on the upper right corner of the Prodigy UI).
+
+## Question 6
+
+`I got the access link to claims from your previous email. [...] there is no option to insert [my] name. i dont know how would you be updated about work progress?`
+
+Answer:
+
+Your annotation URL is personal. You do not need to insert your name, your link is automatically associated to your name.
